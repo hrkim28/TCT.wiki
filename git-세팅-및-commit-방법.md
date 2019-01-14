@@ -1,3 +1,7 @@
+```diff
+- [참고] github 가 더 이상 IE를 지원하지 않습니다.
+- 크롬이나 다른 브라우저로 실행 부탁 드립니다!
+```
 # * git 세팅 및 commit 방법  
 
 ## 1. git bash 사용 
@@ -17,7 +21,7 @@ $git config --global user.email "가입시 사용한 메일주소"
 
 (예시) - 팀원 분들 세팅 완료되시면 해당 계정 정보 삭제하겠습니다.
 $git config --global user.name "hrkim28"
-$git config --global user.email "khr76693@lgcns.com" 
+$git config --global user.email "khr76693@lgcns.com"
 ~~~
 
 #### 1-4) git bash > git clone을 통해 git repository 저장소 clone  
