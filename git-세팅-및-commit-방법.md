@@ -43,4 +43,8 @@ $git push
   git pull : repository에 소스를 체크아웃/업데이트 받음
 
 $git pull
-~~~
+~~~  
+  
+
+# * 소스코드 Comment(Review) 확인하는 방법
+https://github.com/hrkim28/TCT/wiki/Comment(Review)-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95
